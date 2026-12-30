@@ -2,6 +2,8 @@
 
 Астана, Қазақстан · 8 жыл тәжірибе
 
+**Байланыс:** [almarakhmetova06@gmail.com](mailto:almarakhmetova06@gmail.com)
+
 **Қызметім:** ҚР нормалары бойынша темірбетон (КЖ) және металл (КМ) конструкцияларын есептеу, жұмыс сызбаларын әзірлеу.
 
 **Нысандар:** су резервуарлары, желі каналдары мен камералары, тұрғын үй және қоғамдық ғимараттар, өнеркәсіптік ғимараттар, желілік құрылыстар, арнайы мақсаттағы нысандар, түтін мұржалары, этажеркалар.
@@ -23,6 +25,8 @@
 ### Alma · Structural Engineer (concrete and steel)
 
 Astana, Kazakhstan · 8 years of experience
+
+**Contact:** [almarakhmetova06@gmail.com](mailto:almarakhmetova06@gmail.com)
 
 **What I do:** analysis and working drawings of reinforced concrete (KZh) and steel (KM) structures to Kazakhstan codes.
 
